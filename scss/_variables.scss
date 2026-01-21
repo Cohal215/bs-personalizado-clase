@@ -1,0 +1,25 @@
+
+$primary: #004aad;
+$secondary: #f5a623;
+$success: #2ecc71;
+$info: #0dcaf0;
+$warning: #ffc107;
+$danger: #e74c3c;
+$brand: #c999ff;
+
+/* Tipos */
+
+$font-family-sans-serif: Montserrat, sans-serif;
+$headings-font-family: Montserrat, sans-serif;
+$headings-font-weight: 700;
+
+/* Temas */
+$theme-colors: (
+    "primary": $primary,
+    "secondary": $secondary,
+    "success": $success,
+    "info": $info,
+    "warning": $warning,
+    "danger": $danger,
+    "brand": $brand,
+)

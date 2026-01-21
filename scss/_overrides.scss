@@ -1,0 +1,14 @@
+.btn {
+  border-radius: 0.75rem;
+}
+
+.card {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.text-brand-emphasis {
+  color: shade-color($brand, 60%);
+}
+.bg-brand-subtle {
+  background-color: tint-color($brand, 80%);
+}
